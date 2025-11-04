@@ -6,13 +6,13 @@ npm ci
 ## Run all tests
 
 ```
-WDIO_LOG_LEVEL=debug npm test
+npm test
 ```
 
 ## Run all tests headless
 
 ```
-WDIO_LOG_LEVEL=debug HEADLESS=true npm test
+HEADLESS=true npm test
 ```
 
 ## Run tests with Chrome
